@@ -1,2 +1,1 @@
-Welcome to n-A-S-h wiki page!
-We present an end user's learning path of Garry Morrison's development of a Knowledge Engine[1](http://github.com/GarryMorrison/Feynman-knowledge-engine) implemented in Python3.
+Welcome to n-A-S-h page!
