@@ -1,2 +1,2 @@
 Welcome to the alt_g wiki!
-I am gathering an end user's learning path to http://github.com/GarryMorrison/Feynman-knowledge-engine[Link], implemented with python3
+I am gathering an end user's learning path to http://github.com/GarryMorrison/Feynman-knowledge-engine[a Knowledge Engine], implemented with python3
